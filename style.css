@@ -5,9 +5,9 @@ Description: Custom child theme for the WooCommerce Storefront theme.
 Author: Lorinda Ama
 Template: storefront
 Version: 1.0.0
-Text Domain: lorinda-storefront-child
 GitHub Theme URI: https://github.com/lorinmall/lorinda-storefront-child
 Primary Branch: main
+Text Domain: lorinda-storefront-child
 */
 :root {
   --la-green: #176b3a;
